@@ -16,6 +16,7 @@ If no name is entered in the search field, then all the songs in the site will b
 # Music-Player
 The music player opens when the user clicks on a song to play it. This player is displayed on every page.
 This shows the player when a song is currently playing. This is shown on every page across the app.
+### desktop
 ![player-desktop](https://github.com/mj-gowda/assets/blob/main/music-station/wiki/player-desktop.png?raw=true)
 ### Mobile
 ![player-mobile](https://github.com/mj-gowda/assets/blob/main/music-station/wiki/player-mobile.png?raw=true) 
